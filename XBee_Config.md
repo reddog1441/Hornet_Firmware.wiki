@@ -1,0 +1,1 @@
+One cordinator, one router set to no sleep (both set to address eachother)
